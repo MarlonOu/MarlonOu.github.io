@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>嗶記 Beep｜隱私權政策</title>
+<meta name="description" content="嗶記是個人記帳工具：沒有伺服器、不需註冊、不放廣告、不做追蹤。帳本存在你的裝置，以及你自己的 iCloud 或 Google 帳號備份，開發者讀不到。">
+<meta name="theme-color" content="#F2EFE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0D" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="嗶記 Beep｜隱私權政策">
+<meta property="og:description" content="沒有伺服器、不需註冊、不放廣告、不做追蹤。帳本只在你的裝置與你自己的雲端。">
+<meta property="og:image" content="https://marlonou.github.io/beep/icon.png">
+<link rel="canonical" href="https://marlonou.github.io/beep/privacy.html">
+<link rel="icon" href="/beep/favicon.png">
+<link rel="apple-touch-icon" href="/beep/icon.png">
+<style>
+:root{
+  --paper:#F2EFE7; --card:#FBFAF6; --ink:#16150F; --ink-2:#5E5B4D; --line:#E2DDD0;
+  --signal:#FF5A1F; --signal-text:#B83D0E; --signal-wash:rgba(255,90,31,.10);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --gutter:clamp(20px,4.5vw,48px); --maxw:1080px; --r-s:12px; --r-m:20px; --r-l:28px;
+  --top:60px;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#0F0F0D; --card:#1A1A17; --ink:#F2EFE7; --ink-2:#A9A698; --line:#2A2A26;
+    --signal:#FF6A33; --signal-text:#FF8A5C; --signal-wash:rgba(255,106,51,.14)}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 24px);background:var(--paper)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--signal);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--signal-text)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:6px}
+::selection{background:var(--signal);color:#fff}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:999px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 82%,transparent);
+  backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--top)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px}
+.brand img{width:30px;height:30px;border-radius:22.4%;box-shadow:inset 0 0 0 1px var(--line)}
+.brand small{font-weight:500;color:var(--ink-2);font-size:13px}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-size:14px;color:var(--ink-2);border-radius:999px;transition:color .2s,background-color .2s}
+.nav a:hover{color:var(--ink);background:var(--card)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(28px,4vw,40px)}
+.hero .dot{width:14px;height:14px;border-radius:50%;background:var(--signal);margin-bottom:22px}
+.eyebrow{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink-2)}
+h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.lede{max-width:34em;margin:18px 0 0;font-size:clamp(17px,2vw,19px);color:var(--ink-2)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:22px 0 0;padding:0;list-style:none;font-size:14px;color:var(--ink-2)}
+.meta b{color:var(--ink);font-weight:600}
+
+/* ---------- placeholders the owner must fill ---------- */
+.todo{display:inline-block;padding:0 8px;border:1.5px dashed var(--signal);border-radius:6px;background:var(--signal-wash);color:var(--signal-text);font-weight:600;font-style:normal}
+
+/* ---------- key points ---------- */
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 clamp(40px,6vw,64px);padding:0;list-style:none}
+.keys li{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-m)}
+.keys b{display:block;font-size:17px;margin-bottom:4px}
+.keys span{font-size:15px;line-height:1.6;color:var(--ink-2)}
+@media (max-width:760px){.keys{grid-template-columns:1fr}}
+
+/* ---------- layout: toc + doc ---------- */
+.layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:start;padding-bottom:clamp(64px,10vw,120px)}
+.toc{position:sticky;top:calc(var(--top) + 24px)}
+.toc p{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink-2)}
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.toc a{display:flex;gap:10px;align-items:center;min-height:36px;padding:4px 0;text-decoration:none;font-size:15px;color:var(--ink-2);transition:color .2s}
+.toc a::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--line);transition:background-color .2s,transform .2s var(--ease)}
+.toc a:hover,.toc a[aria-current="true"]{color:var(--ink)}
+.toc a[aria-current="true"]::before{background:var(--signal);transform:scale(1.4)}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .toc{position:static;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-m)}
+  .toc ol{columns:2;column-gap:16px}
+  .toc a{min-height:44px}
+}
+@media (max-width:420px){.toc ol{columns:1}}
+
+.doc{max-width:68ch}
+.doc section + section{margin-top:clamp(40px,5vw,56px);padding-top:clamp(40px,5vw,56px);border-top:1px solid var(--line)}
+.doc h2{margin:0 0 14px;font-size:clamp(22px,2.6vw,26px);line-height:1.3;font-weight:700}
+.doc h2 .n{display:inline-block;min-width:1.6em;color:var(--signal-text);font-variant-numeric:tabular-nums}
+.doc h3{margin:24px 0 6px;font-size:17px;font-weight:700}
+.doc p{margin:0 0 14px}
+.doc ul{margin:0 0 14px;padding-left:1.2em}
+.doc li{margin:4px 0}
+.doc li::marker{color:var(--signal)}
+.note{margin:18px 0;padding:16px 20px;border-left:3px solid var(--signal);background:var(--card);border-radius:0 var(--r-s) var(--r-s) 0;font-size:15px;color:var(--ink-2)}
+.note b{color:var(--ink)}
+
+/* ---------- tables: cards on narrow screens ---------- */
+.tbl{margin:6px 0 16px;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+thead th{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--ink-2);background:color-mix(in srgb,var(--paper) 60%,var(--card))}
+td:first-child{font-weight:600}
+td code{display:block;margin-top:2px;font:500 13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink-2);word-break:break-all}
+@media (max-width:640px){
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table,tbody,tr,td{display:block}
+  tr{padding:14px 16px;border-bottom:1px solid var(--line)}
+  tr:last-child{border-bottom:0}
+  td{padding:2px 0;border:0}
+  td + td::before{content:attr(data-label);display:block;margin-top:8px;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink-2)}
+}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/beep/privacy.html"><img src="/beep/icon.png" alt="" width="30" height="30">嗶記 <small>Beep</small></a>
+    <nav class="nav" aria-label="主要">
+      <a href="#contact">聯絡</a>
+      <a href="/">Marlon Ou</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="eyebrow">嗶記 · 個人記帳</p>
+      <h1 id="hero-h">隱私權政策</h1>
+      <p class="lede">嗶記沒有自己的伺服器，不要求註冊，不放廣告，不做追蹤。你的帳本存在你的裝置上，以及你自己的 iCloud 或 Google 帳號備份裡，開發者讀不到。</p>
+      <ul class="meta">
+        <li><b>生效日期</b>　2026 年 12 月 14 日</li>
+        <li><b>適用</b>　嗶記 iOS、Apple Watch、Android 版</li>
+      </ul>
+    </section>
+
+    <ul class="keys" aria-label="重點">
+      <li><b>沒有帳號、沒有伺服器</b><span>開發者不經手你的任何帳務資料。</span></li>
+      <li><b>不追蹤、不放廣告</b><span>App 內沒有分析工具、廣告 SDK 或第三方追蹤。</span></li>
+      <li><b>自動記帳在裝置上完成</b><span>交易訊息只在手機上解析，不上傳。</span></li>
+    </ul>
+
+    <div class="layout">
+      <nav class="toc" aria-label="本頁目錄">
+        <p>目錄</p>
+        <ol>
+          <li><a href="#data">處理哪些資料</a></li>
+          <li><a href="#auto">自動記帳</a></li>
+          <li><a href="#third">第三方服務</a></li>
+          <li><a href="#perm">權限</a></li>
+          <li><a href="#rights">你的權利</a></li>
+          <li><a href="#kids">兒童</a></li>
+          <li><a href="#change">政策變更</a></li>
+          <li><a href="#contact">聯絡</a></li>
+        </ol>
+      </nav>
+
+      <article class="doc">
+        <section id="data" aria-labelledby="h-data">
+          <h2 id="h-data"><span class="n">1</span>我們處理哪些資料</h2>
+          <div class="tbl">
+            <table>
+              <thead><tr><th scope="col">資料</th><th scope="col">來源</th><th scope="col">存放位置</th></tr></thead>
+              <tbody>
+                <tr><td>記帳紀錄（金額、商家、類別、卡片名稱、日期、備註）</td><td data-label="來源">你輸入，或自動記帳產生</td><td data-label="存放位置">裝置；iOS 另同步到你自己的 iCloud 私有資料庫</td></tr>
+                <tr><td>預算、類別、商家規則等設定</td><td data-label="來源">你輸入</td><td data-label="存放位置">裝置</td></tr>
+                <tr><td>電子發票（號碼、品項、金額、店名）</td><td data-label="來源">掃描紙本發票 QR Code，或你連接的發票存摺、財政部載具</td><td data-label="存放位置">裝置；iOS 另同步到你自己的 iCloud</td></tr>
+                <tr><td>手機條碼、驗證碼、發票存摺金鑰</td><td data-label="來源">你輸入</td><td data-label="存放位置">裝置（iOS 存於鑰匙圈或 App 私有儲存區）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>嗶記不收集姓名、電話、電子郵件、位置、聯絡人或裝置識別碼。</p>
+        </section>
+
+        <section id="auto" aria-labelledby="h-auto">
+          <h2 id="h-auto"><span class="n">2</span>自動記帳如何讀取訊息</h2>
+          <h3>iOS</h3>
+          <p>嗶記不會讀取你的簡訊、郵件或錢包。你在「捷徑」App 自行建立自動化後，捷徑在付款、收到訊息或郵件時，把你選定的內容交給嗶記。你可以隨時在捷徑 App 刪除這些自動化。</p>
+          <h3>Android</h3>
+          <p>你開啟「通知存取權」後，嗶記讀取新出現的通知，只處理符合發卡行與支付 App 格式的交易通知，其他通知一律略過、不保存。銀行簡訊同樣是從它在手機上顯示的通知讀取；嗶記不申請簡訊權限，不會開啟你的簡訊收件匣，也讀不到過去的簡訊。</p>
+          <h3>保存什麼</h3>
+          <p>對交易訊息，嗶記只保存解析出的金額、商家、卡號末四碼與時間。無法解析的銀行訊息會先遮蔽驗證碼，再把前 160 字保留在裝置上的「待處理」清單，由你手動決定；清單最多 50 則，處理後即刪除。驗證碼數字一律不保存。</p>
+          <p class="note"><b>以上處理全部在你的裝置上完成</b>，不會傳送到任何伺服器。</p>
+        </section>
+
+        <section id="third" aria-labelledby="h-third">
+          <h2 id="h-third"><span class="n">3</span>會連線的第三方服務</h2>
+          <div class="tbl">
+            <table>
+              <thead><tr><th scope="col">服務</th><th scope="col">傳送內容</th><th scope="col">時機</th></tr></thead>
+              <tbody>
+                <tr><td>ExchangeRate-API <code>open.er-api.com</code></td><td data-label="傳送內容">不含個人資料的匯率查詢</td><td data-label="時機">記外幣消費時</td></tr>
+                <tr><td>發票存摺 invos <code>mdata-mcp.invos.com.tw</code></td><td data-label="傳送內容">你提供的唯讀金鑰、發票期別</td><td data-label="時機">你連接發票存摺後同步時</td></tr>
+                <tr><td>財政部電子發票平台 <code>einvoice.nat.gov.tw</code></td><td data-label="傳送內容">手機條碼與驗證碼</td><td data-label="時機">你連接載具後同步時</td></tr>
+                <tr><td>Apple iCloud（iOS）</td><td data-label="傳送內容">帳本資料，存在你的 iCloud 私有資料庫</td><td data-label="時機">自動；可在系統設定關閉嗶記的 iCloud</td></tr>
+                <tr><td>Google 備份（Android）</td><td data-label="傳送內容">App 資料，存在你的 Google 帳號</td><td data-label="時機">依系統備份設定</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>上述服務依各自的隱私權政策處理資料。所有連線一律使用 HTTPS。</p>
+        </section>
+
+        <section id="perm" aria-labelledby="h-perm">
+          <h2 id="h-perm"><span class="n">4</span>權限</h2>
+          <ul>
+            <li><b>相機</b>：掃描發票 QR Code。影像只在當下辨識，不保存、不上傳。</li>
+            <li><b>Face ID／生物辨識</b>：解鎖帳本。由系統處理，嗶記拿不到生物特徵。</li>
+            <li><b>通知</b>：發送待確認與回顧提醒。</li>
+            <li><b>通知存取權（Android）</b>：自動記帳讀取交易通知，見第 2 節；預設關閉，需你在系統設定手動開啟。</li>
+          </ul>
+          <p>關閉任何權限後，仍可手動記帳。</p>
+        </section>
+
+        <section id="rights" aria-labelledby="h-rights">
+          <h2 id="h-rights"><span class="n">5</span>你的權利</h2>
+          <p>你可以隨時在 App 內修改、刪除紀錄，或以 CSV 匯出全部資料。刪除 App 會刪除裝置上的資料；iCloud 內的資料可在「設定 › Apple 帳號 › iCloud › 管理儲存空間」刪除。依個人資料保護法，你可就本政策向我們查詢或提出請求。</p>
+        </section>
+
+        <section id="kids" aria-labelledby="h-kids">
+          <h2 id="h-kids"><span class="n">6</span>兒童</h2>
+          <p>嗶記不針對 13 歲以下兒童設計，也不會蓄意處理兒童資料。</p>
+        </section>
+
+        <section id="change" aria-labelledby="h-change">
+          <h2 id="h-change"><span class="n">7</span>政策變更</h2>
+          <p>政策修改時會更新本頁上方的生效日期；重大變更會在 App 內告知。</p>
+        </section>
+
+        <section id="contact" aria-labelledby="h-contact">
+          <h2 id="h-contact"><span class="n">8</span>聯絡</h2>
+          <p>對本政策有任何問題，請來信 <a href="mailto:quchu.app@gmail.com?subject=%E5%97%B6%E8%A8%98%20%E9%9A%B1%E7%A7%81%E6%AC%8A%E5%95%8F%E9%A1%8C">quchu.app@gmail.com</a>。</p>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 嗶記 Beep・Marlon Ou</span>
+    <nav aria-label="頁尾"><a href="#main">隱私權政策</a><a href="/">其他作品</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.toc a'));
+  if (!('IntersectionObserver' in window) || !links.length) return;
+  var map = {}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a });
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      links.forEach(function(a){ a.removeAttribute('aria-current') });
+      var a = map[e.target.id]; if (a) a.setAttribute('aria-current', 'true');
+    });
+  }, {rootMargin:'-20% 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){ var s = document.getElementById(id); if (s) io.observe(s) });
+})();
+</script>
+</body>
+</html>
